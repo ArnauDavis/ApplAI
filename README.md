@@ -5,7 +5,7 @@ A local-first AI job search assistant and application tracker that parses job po
 **Link to project:** Designed to run locally on your machine (no live public link required — keeps your career data private and runs local LLM inference via Ollama).
 
 <div style="height: 200px; overflow: hidden;">
-    <img src="public/ollamaCoverLetterDemo.gif" style="height: auto; width: 100%; object-fit: cover; transform: translateY(-30px);" alt="project-demo-gif"/>
+    <img src="frontend\public\ollamaCoverLetterDemo.gif" style="height: auto; width: 100%; object-fit: cover; transform: translateY(-30px);" alt="project-demo-gif"/>
 </div>
 
 **Tech used:** TypeScript, React, Tailwind CSS, PostgreSQL (Neon), Prisma ORM, Ollama
