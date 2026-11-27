@@ -8,7 +8,25 @@ A local-first AI job search assistant and application tracker that parses job po
     <img src="frontend\public\ollamaCoverLetterDemo.gif" style="height: auto; width: 100%; object-fit: cover; transform: translateY(-30px);" alt="project-demo-gif"/>
 </div>
 
-**Tech used:** TypeScript, React, Tailwind CSS, PostgreSQL (Neon), Prisma ORM, Ollama
+## Technologies Used
+
+<p>
+  <a href="https://www.typescriptlang.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript" width="64" /></a>&nbsp;
+  <a href="https://react.dev/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React" width="64" /></a>&nbsp;
+  <a href="https://vite.dev/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" alt="Vite" width="64" /></a>&nbsp;
+  <a href="https://tailwindcss.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" width="64" /></a>&nbsp;
+  <a href="https://nodejs.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node.js" width="64" /></a>&nbsp;
+  <a href="https://www.prisma.io/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/prisma/prisma-original.svg" alt="Prisma" width="64" /></a>&nbsp;
+  <a href="https://neon.tech/"><img src="https://neon.tech/favicon/favicon.svg" alt="Neon" width="64" /></a>&nbsp;
+  <a href="https://www.postgresql.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="64" /></a>&nbsp;
+  <a href="https://ollama.com/"><img src="https://cdn.simpleicons.org/ollama/111827" alt="Ollama" width="64" /></a>
+</p>
+
+| Area | Technologies and documentation |
+| --- | --- |
+| Frontend | [TypeScript](https://www.typescriptlang.org/docs/), [React](https://react.dev/), [Vite](https://vite.dev/), [Tailwind CSS](https://tailwindcss.com/docs) |
+| Backend and data | [Node.js](https://nodejs.org/docs/), [Prisma](https://www.prisma.io/docs), [Neon](https://neon.tech/docs) (Serverless [PostgreSQL](https://www.postgresql.org/docs/)) |
+| Local AI inference | [Ollama](https://docs.ollama.com/) |
 
 <br>
 
